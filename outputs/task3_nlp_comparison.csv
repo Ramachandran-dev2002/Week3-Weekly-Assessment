@@ -1,0 +1,3 @@
+Features,Accuracy,Macro F1
+TF-IDF,1.0,1.0
+Average Word2Vec,0.9166666666666666,0.9153439153439153

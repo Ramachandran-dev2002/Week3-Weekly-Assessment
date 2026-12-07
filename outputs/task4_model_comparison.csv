@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1,Training Time (s),Inference Time (s/row)
+TF-IDF,1.0,1.0,,
+Average Word2Vec,0.9166666666666666,0.9153439153439153,,
+DistilBERT,1.0,1.0,341.38350760005414,0.14222021805633428

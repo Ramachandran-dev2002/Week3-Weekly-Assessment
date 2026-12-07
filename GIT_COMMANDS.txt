@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "Start Week 3 deep learning NLP assessment"
+git status
+git log --oneline
